@@ -4,7 +4,7 @@ A directory of practical agent skills for research, writing, product planning, a
 
 这套 skill 是我平时拿来干活的：查资料、做选择、写东西、做产品，再把长任务和多台电脑安排起来。原来给一个具体问题写的招数，也可以拿去解决别的同类问题，各仓 README 里都有具体用法。
 
-每个 skill 都是一个单独的仓库，仓库根目录就是 `SKILL.md`。这里不放任何 skill 正文，只列出我还在维护的那些，挑你要的装。
+每个 skill 都是一个单独的仓库，仓库根目录就是 `SKILL.md`（turn-guard 例外：它是一组粘进 `settings.json` 的配置）。这里不放任何 skill 正文，只列出我还在维护的那些，挑你要的装。
 
 ## 安装
 
@@ -17,10 +17,10 @@ npx skills add ruodou233/<skill 名> -g
 - `-g` 是装到用户目录，所有项目都能用；不加就只装进当前项目。
 - 它会识别你电脑上装了哪些 Agent，让你选装到哪几个。Claude Code 装在 `~/.claude/skills/`，Codex 装在 `~/.agents/skills/`，支持的 Agent 有 79 个。只装给其中一个，加 `-a claude-code` 或 `-a codex`；不想被提问，再加 `-y`。
 - 先看看仓库里有什么、不安装：`npx skills add ruodou233/<skill 名> --list`。
-- 更新：`npx skills update <skill 名>`；只想检查有没有新版：`npx skills check`。想固定在某个 tag，写成 `ruodou233/<skill 名>@<tag>`。
+- 更新：`npx skills update`（全部更新）；只想检查有没有新版：`npx skills check`。想固定在某个 tag，写成 `ruodou233/<仓库名>@<tag>`。
 - 需要 Node.js 22.20 以上。它默认收集匿名使用数据，设 `DISABLE_TELEMETRY=1` 可关闭。
 
-不用 Node 也行：`git clone https://github.com/ruodou233/<skill 名>.git ~/.claude/skills/<skill 名>`（Codex 放 `~/.agents/skills/`）。
+不用 Node 也行：`git clone https://github.com/ruodou233/<仓库名>.git ~/.claude/skills/<skill 名>`（Codex 放 `~/.agents/skills/`）；`<skill 名>` 取仓库里 `SKILL.md` 的 `name`，多数与仓库名一致，`claude-cache-keepalive` 是 `cache-keepalive`，`sound-skill` 是 `sound`。
 
 按需装，别一次全装：每个装上的 skill 都会占一点上下文。
 
