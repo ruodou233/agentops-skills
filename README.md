@@ -20,7 +20,7 @@ npx skills add ruodou233/<skill 名> -g
 - 更新：`npx skills update`（全部更新）；只想检查有没有新版：`npx skills check`。想固定在某个 tag，写成 `ruodou233/<仓库名>@<tag>`。
 - 需要 Node.js 22.20 以上。它默认收集匿名使用数据，设 `DISABLE_TELEMETRY=1` 可关闭。
 
-不用 Node 也行：`git clone https://github.com/ruodou233/<仓库名>.git ~/.claude/skills/<skill 名>`（Codex 放 `~/.agents/skills/`）；`<skill 名>` 取仓库里 `SKILL.md` 的 `name`，多数与仓库名一致，`claude-cache-keepalive` 是 `cache-keepalive`，`sound-skill` 是 `sound`。
+不用 Node 也行：`git clone https://github.com/ruodou233/<仓库名>.git ~/.claude/skills/<skill 名>`（Codex 放 `~/.agents/skills/`）；`<skill 名>` 取仓库里 `SKILL.md` 的 `name`，多数与仓库名一致，`claude-cache-keepalive` 是 `cache-keepalive`，`sound-skill` 是 `sound`，`handoff` 是 `jiaojie`。
 
 按需装，别一次全装：每个装上的 skill 都会占一点上下文。
 
@@ -57,6 +57,7 @@ npx skills add ruodou233/<skill 名> -g
 |---|---|---|
 | [agent-orchestration](https://github.com/ruodou233/agent-orchestration) | 复杂任务跑到半夜，你不可能一直盯着。让 Agent 分工跑长任务和批量工作，你只管第二天早上收结果。<br>Coordinate AI agents for long-running tasks, parallel work, and overnight workflows. | `npx skills add ruodou233/agent-orchestration -g` |
 | [connect-computers](https://github.com/ruodou233/connect-computers) | 把多台电脑连成一个工作网络，共用算力、调用远端 Agent，离开电脑也能接着干。<br>Set up SSH, VPN, remote desktop access, and remote AI agents across your computers for work at home and on the go. | `npx skills add ruodou233/connect-computers -g` |
+| [handoff](https://github.com/ruodou233/handoff) | 对话越聊越长，压缩一次忘一点？`/jiaojie` 把任务写成只含最终方案的文件，冷读补缺、你改定后，全新会话接着做。<br>Hand off an in-progress task to a fresh agent session: one status file with only the final plan, cold-read for gaps, approved by you. | `npx skills add ruodou233/handoff -g` |
 | [upgrade-audit](https://github.com/ruodou233/upgrade-audit) | 把对话里的偏好和踩坑经验沉淀下来，定期检查记忆与 skill，更新过时内容、清理冗余，少教 AI 几遍。<br>Review conversation history, agent memory, and skills to identify reusable lessons and propose updates to outdated instructions. | `npx skills add ruodou233/upgrade-audit -g` |
 | [web-access](https://github.com/ruodou233/web-access) | 给 Agent 补上联网策略、浏览器操作和站点经验，用来查资料、读网页、找旧链接和处理网页任务。（基于 [eze-is/web-access](https://github.com/eze-is/web-access)）<br>An agent skill for web research and browser automation, including logged-in pages, dynamic content, and browser history search. | `npx skills add ruodou233/web-access -g` |
 | [turn-guard](https://github.com/ruodou233/turn-guard) | Agent 老忘流程？用 Claude Code 自带的 prompt hook、`background_tasks`、`StopFailure` 和 `/goal`，把送审、收尾、报错提醒带回对话，几段配置直接粘贴。<br>Copy-paste recipes for Claude Code's built-in hooks and `/goal`. | 配置配方，按仓库 README 粘进 `settings.json` |
