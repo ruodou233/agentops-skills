@@ -6,19 +6,27 @@ A directory of practical agent skills for research, writing, product planning, a
 
 每个 skill 都是一个单独的仓库，仓库根目录就是 `SKILL.md`（turn-guard 例外：它是一组粘进 `settings.json` 的配置）。这里不放任何 skill 正文，只列出我还在维护的那些，挑你要的装。
 
+## 从任务选入口
+
+- 想改一段文字，可以用 [de-ai-taste](https://github.com/ruodou233/de-ai-taste) 先标出原句，再决定怎么改。
+- 想买一件不熟悉的设备，可以先让 [community-buzz](https://github.com/ruodou233/community-buzz) 找到真实使用者的反馈，再把原始链接、预算和硬条件交给 [smart-buyer](https://github.com/ruodou233/smart-buyer) 比较候选。
+- 想搭一套自己的工作台，可以从 [agentops-playbook](https://github.com/ruodou233/agentops-playbook) 看工具和自动化如何连接。
+
 ## 安装
 
+以下命令需要 Node.js 22.20 或更高版本。斜杠后填 GitHub 仓库名。例如安装 `handoff` 后，用 `/jiaojie` 调用。`turn-guard` 按仓库说明配置。
+
 ```bash
-npx skills add ruodou233/<skill 名> -g
+npx skills add ruodou233/<仓库名> -g
 ```
 
 用的是 [vercel-labs/skills](https://github.com/vercel-labs/skills)（`npx skills`）：
 
 - `-g` 是装到用户目录，所有项目都能用；不加就只装进当前项目。
-- 它会识别你电脑上装了哪些 Agent，让你选装到哪几个。Claude Code 装在 `~/.claude/skills/`，Codex 装在 `~/.agents/skills/`，支持的 Agent 有 79 个。只装给其中一个，加 `-a claude-code` 或 `-a codex`；不想被提问，再加 `-y`。
-- 先看看仓库里有什么、不安装：`npx skills add ruodou233/<skill 名> --list`。
+- 它会识别你电脑上装了哪些 Agent，让你选装到哪几个。Claude Code 装在 `~/.claude/skills/`，Codex 装在 `~/.agents/skills/`。只装给其中一个，加 `-a claude-code` 或 `-a codex`；不想被提问，再加 `-y`。
+- 先看看仓库里有什么、不安装：`npx skills add ruodou233/<仓库名> --list`。
 - 更新：`npx skills update`（全部更新）；只想检查有没有新版：`npx skills check`。想固定在某个 tag，写成 `ruodou233/<仓库名>@<tag>`。
-- 需要 Node.js 22.20 以上。它默认收集匿名使用数据，设 `DISABLE_TELEMETRY=1` 可关闭。
+- 命令行工具默认收集匿名使用数据。`DISABLE_TELEMETRY=1` 同时关闭遥测和安全审计请求，详见[工具说明](https://github.com/vercel-labs/skills#telemetry)。
 
 不用 Node 也行：`git clone https://github.com/ruodou233/<仓库名>.git ~/.claude/skills/<skill 名>`（Codex 放 `~/.agents/skills/`）；`<skill 名>` 取仓库里 `SKILL.md` 的 `name`，多数与仓库名一致，`claude-cache-keepalive` 是 `cache-keepalive`，`sound-skill` 是 `sound`，`handoff` 是 `jiaojie`。
 
