@@ -49,7 +49,7 @@ npx skills add ruodou233/<仓库名> -g
 |---|---|---|
 | [improve-product-plan](https://github.com/ruodou233/improve-product-plan) | 把应用、个人工具、自动化或游戏想法问明白，定好第一版与验收场景，写成能交给开发的 SPEC.md。<br>Plan product requirements and MVP scope, then produce a development spec with milestones and acceptance criteria. | `npx skills add ruodou233/improve-product-plan -g` |
 | [cross-review](https://github.com/ruodou233/cross-review) | AI 的活总差一点，总要你擦屁股，总打丑补丁？让另一家 AI 挑刺复查，自己把活干完整，不用你一直兜底。<br>An agent skill for independent code and design reviews across AI providers, checking correctness, complexity, and better approaches. | `npx skills add ruodou233/cross-review -g` |
-| [craft-frontend-ppt](https://github.com/ruodou233/craft-frontend-ppt) | 让网页成为舞台：把讲稿做成在浏览器里讲的演讲，零依赖翻页底座、一页一个特效、离线演讲者窗与排练计时。<br>Web talks in the browser: zero-dependency slide stage, one coded effect per slide, offline presenter window and rehearsal timing. | `npx skills add ruodou233/craft-frontend-ppt -g` |
+| [craft-frontend-ppt](https://github.com/ruodou233/craft-frontend-ppt) | 让网页成为舞台：把讲稿做成在浏览器里讲的演讲，零依赖翻页底座、按内容选择动效、离线演讲者窗与排练计时。<br>Web talks in the browser: zero-dependency slide stage, optional motion, offline presenter window and rehearsal timing. | `npx skills add ruodou233/craft-frontend-ppt -g` |
 
 ### 处理资料和写作
 
@@ -65,8 +65,8 @@ npx skills add ruodou233/<仓库名> -g
 |---|---|---|
 | [agent-orchestration](https://github.com/ruodou233/agent-orchestration) | 复杂任务跑到半夜，你不可能一直盯着。让 Agent 分工跑长任务和批量工作，你只管第二天早上收结果。<br>Coordinate AI agents for long-running tasks, parallel work, and overnight workflows. | `npx skills add ruodou233/agent-orchestration -g` |
 | [connect-computers](https://github.com/ruodou233/connect-computers) | 把多台电脑连成一个工作网络，共用算力、调用远端 Agent，离开电脑也能接着干。<br>Set up SSH, VPN, remote desktop access, and remote AI agents across your computers for work at home and on the go. | `npx skills add ruodou233/connect-computers -g` |
-| [handoff](https://github.com/ruodou233/handoff) | 对话越聊越长，压缩一次忘一点？`/jiaojie` 把任务写成只含最终方案的文件，冷读补缺、你改定后，全新会话接着做。<br>Hand off an in-progress task to a fresh agent session: one status file with only the final plan, cold-read for gaps, approved by you. | `npx skills add ruodou233/handoff -g` |
-| [work-to-skill](https://github.com/ruodou233/work-to-skill) | 同一类活教了 AI 三遍？刚干完就让 AI 把最终做法存成 skill，再换一个不带上下文的 AI 把过程叙述和废话删干净。<br>Turn the work you just finished with an AI into a reusable skill: final path only, then a clean-context agent strips the rest. | `npx skills add ruodou233/work-to-skill -g` |
+| [handoff](https://github.com/ruodou233/handoff) | 对话越聊越长，压缩一次忘一点？`/jiaojie` 把任务写成只含最终方案的文件，复杂交接可先冷读补缺，你改定后，全新会话接着做。<br>Hand off an in-progress task to a fresh agent session: one status file with only the final plan, with an optional independent read for gaps, approved by you. | `npx skills add ruodou233/handoff -g` |
+| [work-to-skill](https://github.com/ruodou233/work-to-skill) | 同一类活教了 AI 三遍？刚干完就让 AI 把最终做法存成 skill，留下实测参数和例外，拿不准时再请新会话试读。<br>Turn the work you just finished with an AI into a reusable skill: keep tested steps, parameters and exceptions. | `npx skills add ruodou233/work-to-skill -g` |
 | [upgrade-audit](https://github.com/ruodou233/upgrade-audit) | 把对话里的偏好和踩坑经验沉淀下来，定期检查记忆与 skill，更新过时内容、清理冗余，少教 AI 几遍。<br>Review conversation history, agent memory, and skills to identify reusable lessons and propose updates to outdated instructions. | `npx skills add ruodou233/upgrade-audit -g` |
 | [web-access](https://github.com/ruodou233/web-access) | 给 Agent 补上联网策略、浏览器操作和站点经验，用来查资料、读网页、找旧链接和处理网页任务。（基于 [eze-is/web-access](https://github.com/eze-is/web-access)）<br>An agent skill for web research and browser automation, including logged-in pages, dynamic content, and browser history search. | `npx skills add ruodou233/web-access -g` |
 | [turn-guard](https://github.com/ruodou233/turn-guard) | Agent 老忘流程？用 Claude Code 自带的 prompt hook、`background_tasks`、`StopFailure` 和 `/goal`，把送审、收尾、报错提醒带回对话，几段配置直接粘贴。<br>Copy-paste recipes for Claude Code's built-in hooks and `/goal`. | 配置配方，按仓库 README 粘进 `settings.json` |
@@ -78,7 +78,7 @@ npx skills add ruodou233/<仓库名> -g
 | [free-token-eggs](https://github.com/ruodou233/free-token-eggs) | 免费额度找半天、领一圈，模型还不好用？帮你挑值得领的免费 AI token——太蠢的大模型不收录，吃点好的。<br>Find worthwhile free LLM API credits and AI trials, with eligibility, expiry dates, and claim links checked. | `npx skills add ruodou233/free-token-eggs -g` |
 | [codex-reset-watch](https://github.com/ruodou233/codex-reset-watch) | Codex 额度哨兵：看剩余额度、消耗速度和重置信号，告诉你现在能不能猛猛蹬。<br>Track Codex usage limits, spending pace, and reset signals to plan your next tasks. | `npx skills add ruodou233/codex-reset-watch -g` |
 | [claude-cache-keepalive](https://github.com/ruodou233/claude-cache-keepalive) | 缓存命中可以节省 90% token。保温值不值？先查缓存寿命、再算账、最后挑现成工具。<br>Decide whether prompt-cache keepalive pays off: check your TTL, do the math, then pick an existing tool. | `npx skills add ruodou233/claude-cache-keepalive -g` |
-| [workbuddy-prompt-slim](https://github.com/ruodou233/workbuddy-prompt-slim) | 给 WorkBuddy 的内置提示词做精简，升级后一条命令重放<br>Slim down WorkBuddy's built-in prompts and replay after every update | `npx skills add ruodou233/workbuddy-prompt-slim -g` |
+| [workbuddy-prompt-slim](https://github.com/ruodou233/workbuddy-prompt-slim) | 给 WorkBuddy 的内置提示词做精简，升级后比对差异再重放<br>Slim down WorkBuddy's built-in prompts and review changes before replay | `npx skills add ruodou233/workbuddy-prompt-slim -g` |
 
 ### 每天替你盯着
 
