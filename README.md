@@ -1,16 +1,16 @@
 # AI Agent 技能目录｜AI Agent Skills Directory
 
-A directory of practical agent skills for research, writing, product planning, and task orchestration. Each skill lives in its own repo; install any of them with one `npx skills` command.
+A directory of practical agent skills for research, writing, product planning, and task orchestration. Install standalone skills with `npx skills`, or use the AgentOps Playbook for the complete workspace.
 
 这套 skill 是我平时拿来干活的：查资料、做选择、写东西、做产品，再把长任务和多台电脑安排起来。原来给一个具体问题写的招数，也可以拿去解决别的同类问题，各仓 README 里都有具体用法。
 
-每个 skill 都是一个单独的仓库，仓库根目录就是 `SKILL.md`（turn-guard 例外：它是一组粘进 `settings.json` 的配置）。这里不放任何 skill 正文，只列出我还在维护的那些，挑你要的装。
+独立发布的 skill 各有一个仓库，仓库根目录就是 `SKILL.md`（turn-guard 例外：它是一组粘进 `settings.json` 的配置）。这里不放任何 skill 正文，只列出我还在维护的那些，挑你要的装。
 
 ## 从任务选入口
 
 - 想改一段文字，可以用 [de-ai-taste](https://github.com/ruodou233/de-ai-taste) 先标出原句，再决定怎么改。
 - 想买一件不熟悉的设备，可以先让 [community-buzz](https://github.com/ruodou233/community-buzz) 找到真实使用者的反馈，再把原始链接、预算和硬条件交给 [smart-buyer](https://github.com/ruodou233/smart-buyer) 比较候选。
-- 想搭一套自己的工作台，可以从 [agentops-playbook](https://github.com/ruodou233/agentops-playbook) 看工具和自动化如何连接。
+- 搭建[完整 AgentOps 工作台](https://github.com/ruodou233/agentops-playbook)，接入共享偏好、跨客户端派工、会审、日审和交付检查。[工作台技能目录](https://github.com/ruodou233/agentops-playbook/tree/main/skills)列出了随仓提供的入口和依赖。
 
 ## 安装
 
